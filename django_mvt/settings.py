@@ -76,9 +76,9 @@ WSGI_APPLICATION = 'django_mvt.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'biblioteca',
+        'NAME': 'biblioteca01',
         'USER': 'postgres',
-        'PASSWORD': 'postgres',
+        'PASSWORD': '123456789',
         'HOST': 'localhost',
         'PORT': '5432',
     }
